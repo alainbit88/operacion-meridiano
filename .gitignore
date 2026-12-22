@@ -1,0 +1,28 @@
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores
+.vscode/
+.idea/
+*.swp
+*~
+
+# Node (solo herramientas de CI locales)
+node_modules/
+npm-debug.log*
+package-lock.json
+
+# Builds y temporales
+dist/
+build/
+tmp/
+*.log
+
+# Secretos: NUNCA en el repo
+.env
+.env.*
+*.pem
+*.key
+secrets.*

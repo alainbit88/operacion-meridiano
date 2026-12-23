@@ -10,4 +10,5 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y 
 - Licencias: MIT para el código y ASSETS-LICENSE (todos los derechos reservados) para arte y personajes.
 - `.gitignore`, `.editorconfig`, plantillas de issues y Pull Request, guía de contribución.
 - Workflow de GitHub Actions que valida HTML, JavaScript y los JSON de datos.
+- Día 2 (23/12/2026): documentación de diseño (personajes, guía de estilo, nombres) y arte conceptual v1 de Nora Ceiba, Mateo "Mapa" Ortega y La Urraca.
 - Milestone «v0.1 jugable» con un issue por cada uno de los 15 días.

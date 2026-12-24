@@ -1,0 +1,32 @@
+:root{--tinta:#1d2b4a;--mostaza:#d9a21b;--lacre:#a3262a;--papel:#f3e9d2}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;background:var(--tinta);color:var(--papel);
+  font-family:"Trebuchet MS",system-ui,sans-serif;-webkit-tap-highlight-color:transparent}
+.pantalla{min-height:100dvh;display:flex;flex-direction:column;align-items:center;
+  padding:env(safe-area-inset-top) 16px env(safe-area-inset-bottom);
+  background:radial-gradient(circle at 50% 30%,#2a3d68 0,var(--tinta) 70%)}
+.portada{width:100%;max-width:420px;text-align:center;padding:20px 0 24px}
+.sello{display:inline-block;margin:0;padding:4px 10px;border:2px solid var(--lacre);color:var(--lacre);
+  background:var(--papel);font:700 .72rem "Courier New",monospace;letter-spacing:.12em;transform:rotate(-3deg)}
+h1{margin:18px 0 6px;font:700 2.6rem/1 "Courier New",monospace;letter-spacing:.04em;text-transform:uppercase}
+h1 span{color:var(--mostaza);font-size:3.1rem}
+.lema{margin:0 0 16px;font-style:italic;opacity:.9}
+.retrato{width:min(60vw,240px);margin:0 auto 20px;padding:8px 8px 22px;background:var(--papel);
+  box-shadow:0 6px 0 rgba(0,0,0,.35);transform:rotate(2deg)}
+.retrato img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;filter:sepia(.25) contrast(1.05)}
+.menu{display:flex;flex-direction:column;gap:12px}
+.boton{min-height:52px;padding:12px 18px;border:3px solid var(--papel);border-radius:6px;background:transparent;
+  color:var(--papel);font:700 1.05rem "Courier New",monospace;letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
+.boton.principal{background:var(--mostaza);border-color:var(--mostaza);color:var(--tinta)}
+.boton:active{transform:translateY(2px)}
+.boton:focus-visible{outline:3px solid var(--mostaza);outline-offset:3px}
+.version{margin:22px 0 0;font:.75rem "Courier New",monospace;opacity:.7}
+.panel{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;padding:20px;background:rgba(10,16,30,.8)}
+.panel[hidden]{display:none}
+.hoja{width:100%;max-width:420px;max-height:90dvh;overflow:auto;padding:22px;background:var(--papel);
+  color:var(--tinta);border-top:14px solid var(--mostaza);border-radius:4px}
+.hoja h2{margin:0 0 12px;font:700 1.4rem "Courier New",monospace;text-transform:uppercase}
+.hoja p,.hoja li{line-height:1.45}
+.hoja .boton{width:100%;margin-top:14px;color:var(--tinta);border-color:var(--tinta)}
+.hoja .boton.principal{color:var(--tinta)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}

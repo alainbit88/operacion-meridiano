@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#1d2b4a">
+  <meta name="description" content="Operación Meridiano: juego de detectives que persiguen a La Urraca por el mundo.">
+  <title>Operación Meridiano</title>
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+  <main id="app" class="pantalla">
+    <section id="titulo" class="portada" aria-labelledby="tit">
+      <p class="sello">CONFIDENCIAL · OFICINA MERIDIANO</p>
+      <h1 id="tit">Operación<br><span>Meridiano</span></h1>
+      <p class="lema">La Urraca ha vuelto a volar. Síguela por el mundo.</p>
+      <div class="retrato"><img src="assets/arte/nora-ceiba.jpg" alt="Nora Ceiba, detective de la Oficina Meridiano" width="240" height="320"></div>
+      <nav class="menu" aria-label="Menú principal">
+        <button id="btn-jugar" class="boton principal" type="button">Nuevo caso</button>
+        <button id="btn-como" class="boton" type="button">Cómo jugar</button>
+        <button id="btn-creditos" class="boton" type="button">Créditos</button>
+      </nav>
+      <p class="version">v0.1 en construcción · día 3 de 15</p>
+    </section>
+
+    <section id="panel" class="panel" hidden role="dialog" aria-modal="true" aria-labelledby="panel-tit">
+      <div class="hoja">
+        <h2 id="panel-tit"></h2>
+        <div id="panel-txt"></div>
+        <button id="btn-cerrar" class="boton principal" type="button">Entendido</button>
+      </div>
+    </section>
+  </main>
+  <script src="js/titulo.js"></script>
+</body>
+</html>
